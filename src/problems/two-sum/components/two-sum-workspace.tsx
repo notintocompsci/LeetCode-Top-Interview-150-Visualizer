@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { PythonCodePanel } from "@/components/code/python-code-panel";
+import { WorkspaceStats } from "@/components/problems/workspace-stats";
 import { cn } from "@/lib/utils";
 import { pythonCode } from "../code";
 import type { Step } from "../steps";
@@ -85,7 +86,7 @@ export function TwoSumWorkspace({
           </div>
         </section>
 
-        <aside className="grid gap-7 p-5 sm:grid-cols-3 xl:block xl:space-y-8">
+        <WorkspaceStats>
           <section>
             <h3 className="mb-4 text-xs uppercase tracking-widest text-muted-foreground">Variables</h3>
             <dl className="space-y-3 font-mono text-sm">
@@ -104,7 +105,7 @@ export function TwoSumWorkspace({
             <p className="font-mono text-3xl">O(n)</p>
             <p className="mt-2 text-xs text-muted-foreground">Average time · O(n) space</p>
           </section>
-        </aside>
+        </WorkspaceStats>
       </div>
 
       <footer className="flex flex-wrap items-center gap-3 border-t bg-white/[0.025] p-4">
