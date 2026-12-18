@@ -23,6 +23,13 @@ const problems = [
     href: "/problems/surrounded-regions",
   },
   {
+    number: 133,
+    name: "Clone Graph",
+    difficulty: "Medium",
+    pattern: "Graph · DFS",
+    href: "/problems/clone-graph",
+  },
+  {
     number: 146,
     name: "LRU Cache",
     difficulty: "Medium",
