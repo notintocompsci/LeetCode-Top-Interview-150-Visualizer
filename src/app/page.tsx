@@ -9,6 +9,13 @@ const problems = [
     href: "/problems/two-sum",
   },
   {
+    number: 48,
+    name: "Rotate Image",
+    difficulty: "Medium",
+    pattern: "Matrix · Layer Rotation",
+    href: "/problems/rotate-image",
+  },
+  {
     number: 146,
     name: "LRU Cache",
     difficulty: "Medium",

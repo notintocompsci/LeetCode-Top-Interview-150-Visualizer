@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     "algorithm visualization",
     "Python solutions",
     "Two Sum",
+    "Rotate Image",
     "LRU Cache",
   ],
   robots: { index: true, follow: true },

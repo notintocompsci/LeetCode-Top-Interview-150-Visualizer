@@ -9,14 +9,14 @@ type PythonCodePanelProps = {
   height?: string;
 };
 
-const tokenPattern = /#[^\n]*|(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|\b(?:class|def|for|in|if|else|elif|return|del|None|True|False|and|or|not|is)\b|\b(?:self|List|Node|LRUCache|int|len|enumerate|range)\b|\b\d+\b|(?:==|!=|<=|>=|->|[=+\-*/<>])/g;
+const tokenPattern = /#[^\n]*|(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|\b(?:class|def|for|while|in|if|else|elif|return|del|None|True|False|and|or|not|is)\b|\b(?:self|List|Node|LRUCache|int|len|enumerate|range)\b|\b\d+\b|(?:==|!=|<=|>=|->|[=+\-*/<>])/g;
 
 function tokenColor(token: string): string {
   if (token.startsWith("#")) return "text-neutral-500";
   if (token.startsWith('"') || token.startsWith("'")) return "text-amber-300";
   if (/^\d+$/.test(token)) return "text-orange-300";
   if (/^(None|True|False)$/.test(token)) return "text-rose-300";
-  if (/^(class|def|for|in|if|else|elif|return|del|and|or|not|is)$/.test(token)) {
+  if (/^(class|def|for|while|in|if|else|elif|return|del|and|or|not|is)$/.test(token)) {
     return "text-violet-300";
   }
   if (/^(self|List|Node|LRUCache|int|len|enumerate|range)$/.test(token)) {
