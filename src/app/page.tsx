@@ -16,6 +16,13 @@ const problems = [
     href: "/problems/rotate-image",
   },
   {
+    number: 130,
+    name: "Surrounded Regions",
+    difficulty: "Medium",
+    pattern: "Graph · General",
+    href: "/problems/surrounded-regions",
+  },
+  {
     number: 146,
     name: "LRU Cache",
     difficulty: "Medium",
@@ -26,7 +33,7 @@ const problems = [
     number: 289,
     name: "Game of Life",
     difficulty: "Medium",
-    pattern: "Graph",
+    pattern: "Matrix · Simulation",
     href: "/problems/game-of-life",
   },
 ] as const;

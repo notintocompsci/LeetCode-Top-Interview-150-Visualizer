@@ -66,7 +66,7 @@ export function GameOfLifePage() {
       <header className="space-y-5">
         <Link href="/" className="text-sm text-muted-foreground hover:text-primary">← All problems</Link>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="font-mono text-sm text-primary">289 / GRAPH</span>
+          <span className="font-mono text-sm text-primary">289 / MATRIX · SIMULATION</span>
           <span className="rounded-full bg-neutral-500/15 px-3 py-1 text-xs text-neutral-300">Medium</span>
         </div>
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Game of Life<span className="text-primary">.</span></h1>
