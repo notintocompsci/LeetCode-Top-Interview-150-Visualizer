@@ -68,7 +68,7 @@ export function LruCachePage() {
           ← All problems
         </Link>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="font-mono text-sm text-primary">146 / HASH MAP · DOUBLY LINKED LIST</span>
+          <span className="font-mono text-sm text-primary">146 / LINKED LIST</span>
           <span className="rounded-full bg-neutral-500/15 px-3 py-1 text-xs text-neutral-300">Medium</span>
         </div>
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">

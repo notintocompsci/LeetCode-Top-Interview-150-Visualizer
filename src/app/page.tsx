@@ -1,4 +1,4 @@
-import { ProblemCard } from "@/components/problems/problem-card";
+import { PatternList } from "@/components/problems/pattern-list";
 
 const problems = [
   {
@@ -19,8 +19,15 @@ const problems = [
     number: 146,
     name: "LRU Cache",
     difficulty: "Medium",
-    pattern: "Hash Map · Doubly Linked List",
+    pattern: "Linked List",
     href: "/problems/lru-cache",
+  },
+  {
+    number: 289,
+    name: "Game of Life",
+    difficulty: "Medium",
+    pattern: "Graph",
+    href: "/problems/game-of-life",
   },
 ] as const;
 
@@ -41,11 +48,7 @@ export default function Home() {
           A personal collection of solutions, explained through interactive
           visualizations. One problem at a time.
         </p>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {problems.map((problem) => (
-            <ProblemCard key={problem.number} {...problem} />
-          ))}
-        </div>
+        <PatternList problems={problems} />
         <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-500">
           Explore the logic. See the pattern.
         </p>
