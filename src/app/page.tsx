@@ -1,3 +1,4 @@
+import { Github } from "lucide-react";
 import { PatternList } from "@/components/problems/pattern-list";
 
 const problems = [
@@ -63,9 +64,21 @@ export default function Home() {
           visualizations. One problem at a time.
         </p>
         <PatternList problems={problems} />
-        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-500">
-          Explore the logic. See the pattern.
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-500">
+            Explore the logic. See the pattern.
+          </p>
+          <a
+            href="https://github.com/notintocompsci"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="notintocompsci on GitHub (opens in a new tab)"
+            className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          >
+            <Github aria-hidden="true" className="size-4" />
+            <span>notintocompsci</span>
+          </a>
+        </div>
       </div>
     </main>
   );
