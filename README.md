@@ -1,5 +1,7 @@
 # LeetCode-Top-Interview-150-Visualizer
 
+An interactive, frontend-only collection of the creator's Python solutions. Follow each algorithm line by line while its data structures update in a 2D workspace. Built with Next.js App Router, TypeScript, Tailwind CSS, shadcn/ui, and Three.js for the shared star background.
+
 ## Preview
 
 ![Two Sum visualization workspace](docs/images/two-sum-workspace.png)
