@@ -65,6 +65,13 @@ const problems = [
     pattern: "Graph · BFS",
     href: "/problems/evaluate-division",
   },
+  {
+    number: 743,
+    name: "Network Delay Time",
+    difficulty: "Medium",
+    pattern: "Other Pattern · Dijkstra",
+    href: "/problems/network-delay-time",
+  },
 ] as const;
 
 export default function Home() {
