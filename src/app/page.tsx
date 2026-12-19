@@ -38,6 +38,20 @@ const problems = [
     href: "/problems/lru-cache",
   },
   {
+    number: 207,
+    name: "Course Schedule",
+    difficulty: "Medium",
+    pattern: "Graph · DFS",
+    href: "/problems/course-schedule",
+  },
+  {
+    number: 210,
+    name: "Course Schedule II",
+    difficulty: "Medium",
+    pattern: "Graph · DFS",
+    href: "/problems/course-schedule-ii",
+  },
+  {
     number: 289,
     name: "Game of Life",
     difficulty: "Medium",
