@@ -17,6 +17,13 @@ const problems = [
     href: "/problems/rotate-image",
   },
   {
+    number: 77,
+    name: "Combinations",
+    difficulty: "Medium",
+    pattern: "Backtracking",
+    href: "/problems/combinations",
+  },
+  {
     number: 130,
     name: "Surrounded Regions",
     difficulty: "Medium",
