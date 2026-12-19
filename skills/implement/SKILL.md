@@ -5,6 +5,8 @@ description: Implement a new LeetCode problem page in this visualizer using the 
 
 # Implement a problem page
 
+Read and follow [Code Writing](../code-writing/SKILL.md) before editing problem code. Apply its readable TypeScript and JSX layout throughout the page and workspace.
+
 Work within this frontend-only Next.js, Tailwind CSS, and shadcn/ui project. Group each problem by the primary category shown on the landing page (the part of its pattern before ` · `). Put its route at `src/app/problems/(category)/<slug>/page.tsx` using a Next.js route group so the public URL stays `/problems/<slug>`. Put its supplied solution, step logic, and problem-specific components in `src/problems/category/<slug>/`. Use lowercase kebab-case category folder names, such as `hash-map`, `matrix`, `graph`, and `linked-list`; reuse an existing category folder when possible. Reuse shared UI only when it serves multiple problems.
 
 Follow the creator's Python solution and algorithmic order. Display their code as supplied, with syntax coloring and an active-line highlight. Generate deterministic state snapshots in the browser so play/pause, previous/next, reset, and timeline seeking remain consistent. Keep playback at a fixed speed; the UI has no speed selector. Validate editable inputs and show a clear result or end state. Do not add a Python runtime or backend.

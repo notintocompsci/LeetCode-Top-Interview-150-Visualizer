@@ -24,7 +24,10 @@ export function LruCachePage() {
   const [error, setError] = useState("");
   const [position, setPosition] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const steps = useMemo(() => buildSteps(capacity, operations), [capacity, operations]);
+  const steps = useMemo(
+    () => buildSteps(capacity, operations),
+    [capacity, operations],
+  );
   const atEnd = position === steps.length - 1;
 
   useEffect(() => {
@@ -39,7 +42,12 @@ export function LruCachePage() {
   function applyInputs(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const nextCapacity = Number(capacityInput);
-    if (!/^\d+$/.test(capacityInput.trim()) || !Number.isSafeInteger(nextCapacity) || nextCapacity < 1 || nextCapacity > 10) {
+    if (
+      !/^\d+$/.test(capacityInput.trim()) ||
+      !Number.isSafeInteger(nextCapacity) ||
+      nextCapacity < 1 ||
+      nextCapacity > 10
+    ) {
       setError("Capacity must be an integer from 1 to 10.");
       return;
     }
@@ -64,12 +72,19 @@ export function LruCachePage() {
   return (
     <main className="mx-auto max-w-[1360px] space-y-10 px-5 py-10 sm:px-8">
       <header className="space-y-5">
-        <Link href="/" className="text-sm text-muted-foreground hover:text-primary">
+        <Link
+          href="/"
+          className="block w-fit pb-2 text-sm text-muted-foreground hover:text-primary"
+        >
           ← All problems
         </Link>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="font-mono text-sm text-primary">146 / LINKED LIST</span>
-          <span className="rounded-full bg-neutral-500/15 px-3 py-1 text-xs text-neutral-300">Medium</span>
+          <span className="font-mono text-sm text-primary">
+            146 / LINKED LIST
+          </span>
+          <span className="rounded-full bg-neutral-500/15 px-3 py-1 text-xs text-neutral-300">
+            Medium
+          </span>
         </div>
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
           LRU Cache<span className="text-primary">.</span>
@@ -78,36 +93,57 @@ export function LruCachePage() {
 
       <div className="grid gap-8 md:grid-cols-2">
         <section aria-labelledby="description" className="space-y-3">
-          <h2 id="description" className="text-xl font-semibold">0. Problem description</h2>
+          <h2 id="description" className="text-xl font-semibold">
+            0. Problem description
+          </h2>
           <p className="leading-relaxed text-muted-foreground">
-            Design a cache with a fixed capacity. <code className="font-mono">get(key)</code> returns
-            the value or −1 when missing. <code className="font-mono">put(key, value)</code> inserts
-            or updates a value. When full, remove the least recently used key.
+            Design a cache with a fixed capacity.{" "}
+            <code className="font-mono">get(key)</code> returns the value or −1
+            when missing. <code className="font-mono">put(key, value)</code>{" "}
+            inserts or updates a value. When full, remove the least recently
+            used key.
           </p>
           <p className="rounded-lg border bg-card p-3 font-mono text-sm">
             capacity = 2 · put(1,1) · put(2,2) · get(1) → 1 · put(3,3) evicts 2
           </p>
         </section>
         <section aria-labelledby="approach" className="space-y-3">
-          <h2 id="approach" className="text-xl font-semibold">1. Approach</h2>
+          <h2 id="approach" className="text-xl font-semibold">
+            1. Approach
+          </h2>
           <p className="leading-relaxed text-muted-foreground">
-            A hash map finds nodes by key. A doubly linked list keeps usage order from LRU to MRU.
-            Every successful get moves its node to the right end. Each put inserts at that end and
-            evicts from the left when capacity is exceeded.
+            A hash map finds nodes by key. A doubly linked list keeps usage
+            order from LRU to MRU. Every successful get moves its node to the
+            right end. Each put inserts at that end and evicts from the left
+            when capacity is exceeded.
           </p>
           <div className="flex flex-wrap gap-3 text-sm">
-            <span className="rounded-lg bg-neutral-500/15 px-3 py-2">Get / put <strong>O(1)</strong> average</span>
-            <span className="rounded-lg bg-neutral-500/15 px-3 py-2">Space <strong>O(capacity)</strong></span>
+            <span className="rounded-lg bg-neutral-500/15 px-3 py-2">
+              Get / put <strong>O(1)</strong> average
+            </span>
+            <span className="rounded-lg bg-neutral-500/15 px-3 py-2">
+              Space <strong>O(capacity)</strong>
+            </span>
           </div>
         </section>
       </div>
 
       <section aria-labelledby="visualization" className="space-y-5">
-        <h2 id="visualization" className="text-xl font-semibold">2. Visualization</h2>
-        <form onSubmit={applyInputs} className="grid gap-4 rounded-2xl border bg-card/90 p-5 sm:grid-cols-[9rem_minmax(0,1fr)_auto] sm:items-end sm:p-7">
+        <h2 id="visualization" className="text-xl font-semibold">
+          2. Visualization
+        </h2>
+        <form
+          onSubmit={applyInputs}
+          className="grid gap-4 rounded-2xl border bg-card/90 p-5 sm:grid-cols-[9rem_minmax(0,1fr)_auto] sm:items-end sm:p-7"
+        >
           <div className="space-y-2">
             <Label htmlFor="capacity">Capacity</Label>
-            <Input id="capacity" inputMode="numeric" value={capacityInput} onChange={(event) => setCapacityInput(event.target.value)} />
+            <Input
+              id="capacity"
+              inputMode="numeric"
+              value={capacityInput}
+              onChange={(event) => setCapacityInput(event.target.value)}
+            />
           </div>
           <div className="space-y-2">
             <Label htmlFor="operations">Operations · one per line</Label>
@@ -125,7 +161,15 @@ export function LruCachePage() {
             </p>
           </div>
           <Button type="submit">Apply inputs</Button>
-          {error && <p id="input-error" role="alert" className="text-sm text-destructive sm:col-span-3">{error}</p>}
+          {error && (
+            <p
+              id="input-error"
+              role="alert"
+              className="text-sm text-destructive sm:col-span-3"
+            >
+              {error}
+            </p>
+          )}
         </form>
 
         <LruCacheWorkspace
@@ -140,8 +184,8 @@ export function LruCachePage() {
           }}
         />
         <p className="text-xs text-muted-foreground">
-          The list runs from least to most recently used. Playback follows your Python solution;
-          the browser simulates each operation.
+          The list runs from least to most recently used. Playback follows your
+          Python solution; the browser simulates each operation.
         </p>
       </section>
     </main>

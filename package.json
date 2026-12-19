@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "check:jsx-tags": "node scripts/check-jsx-tags.mjs",
+    "format:check": "prettier --check 'src/problems/**/*.tsx'",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -31,6 +33,7 @@
     "@types/three": "^0.187.0",
     "eslint": "^9",
     "eslint-config-next": "^16.2.6",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4",
     "tw-animate-css": "^1",
     "typescript": "^5"
