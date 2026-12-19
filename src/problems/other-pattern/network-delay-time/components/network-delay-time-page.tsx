@@ -191,9 +191,9 @@ export function NetworkDelayTimePage() {
           }}
         />
         <p className="text-xs text-muted-foreground">
-          Blue marks the popped node, amber the edge under inspection, and
-          violet a finite shortest arrival time. Heap entries are shown in pop
-          order.
+          Arrows show signal direction and edge labels show travel time. Blue
+          marks the popped node, amber the edge under inspection, and violet a
+          finite arrival time. Heap entries are shown in pop order.
         </p>
       </section>
     </main>

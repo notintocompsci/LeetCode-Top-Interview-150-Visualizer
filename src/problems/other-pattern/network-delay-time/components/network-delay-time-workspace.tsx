@@ -5,6 +5,7 @@ import { PythonCodePanel } from "@/components/code/python-code-panel";
 import { WorkspaceStats } from "@/components/problems/workspace-stats";
 import { pythonCode } from "../code";
 import type { Input, Step } from "../steps";
+import { NetworkGraph } from "./network-graph";
 
 type Props = {
   input: Input;
@@ -67,6 +68,13 @@ export function NetworkDelayTimeWorkspace({
               backgroundSize: "22px 22px",
             }}
           >
+            <div className="mb-5 rounded-xl border border-neutral-800 bg-black/30 p-2 sm:p-4">
+              <h3 className="px-2 pt-2 font-mono text-xs text-neutral-300">
+                network · arrows show direction, labels show travel time
+              </h3>
+              <NetworkGraph step={step} source={input.k} />
+            </div>
+
             <h3 className="mb-3 font-mono text-xs text-neutral-300">
               directed graph · node → (neighbor, time)
             </h3>
