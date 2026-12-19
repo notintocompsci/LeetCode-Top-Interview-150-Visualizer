@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SurroundedRegionsPage } from "@/problems/surrounded-regions/components/surrounded-regions-page";
+import { SurroundedRegionsPage } from "@/problems/graph/surrounded-regions/components/surrounded-regions-page";
 
 export const metadata: Metadata = {
   title: "Surrounded Regions",

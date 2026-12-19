@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CloneGraphPage } from "@/problems/clone-graph/components/clone-graph-page";
+import { CloneGraphPage } from "@/problems/graph/clone-graph/components/clone-graph-page";
 
 export const metadata: Metadata = {
   title: "Clone Graph",

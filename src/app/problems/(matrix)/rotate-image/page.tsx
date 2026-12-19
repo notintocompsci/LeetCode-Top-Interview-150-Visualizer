@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { RotateImagePage } from "@/problems/rotate-image/components/rotate-image-page";
+import { RotateImagePage } from "@/problems/matrix/rotate-image/components/rotate-image-page";
 
 export const metadata: Metadata = {
   title: "Rotate Image",

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { TwoSumPage } from "@/problems/two-sum/components/two-sum-page";
+import { TwoSumPage } from "@/problems/hash-map/two-sum/components/two-sum-page";
 
 export const metadata: Metadata = {
   title: "Two Sum",

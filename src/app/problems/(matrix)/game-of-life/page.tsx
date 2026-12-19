@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { GameOfLifePage } from "@/problems/game-of-life/components/game-of-life-page";
+import { GameOfLifePage } from "@/problems/matrix/game-of-life/components/game-of-life-page";
 
 export const metadata: Metadata = {
   title: "Game of Life",

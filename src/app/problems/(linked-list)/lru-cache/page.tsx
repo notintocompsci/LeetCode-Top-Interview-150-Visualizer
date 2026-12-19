@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LruCachePage } from "@/problems/lru-cache/components/lru-cache-page";
+import { LruCachePage } from "@/problems/linked-list/lru-cache/components/lru-cache-page";
 
 export const metadata: Metadata = {
   title: "LRU Cache",

@@ -42,15 +42,14 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.example npm run build -- --webpack
 
 ## Project structure
 
-- `src/app/`: routes, metadata, root layout, global styles, and favicon.
-- `src/problems/two-sum/`: Two Sum solution, trace logic, and workspace.
-- `src/problems/lru-cache/`: LRU Cache solution, operation trace, and workspace.
+- `src/app/`: routes, metadata, root layout, global styles, and favicon. Problem routes are grouped by category under `src/app/problems/(category)/` without changing their URLs.
+- `src/problems/<category>/<slug>/`: each problem's solution, trace logic, and workspace, grouped by its primary landing-page category (`hash-map`, `matrix`, `graph`, or `linked-list`).
 - `src/components/code/`: shared Python syntax highlighting.
 - `src/components/problems/`: landing-page problem cards.
 - `src/components/ui/`: shared shadcn components.
 - `src/components/background/`: Three.js starfield.
 
-Give each new problem its own folder under `src/problems/`. Move components into shared directories only when multiple problems use them.
+Give each new problem its own folder under its category in `src/problems/`. Move components into shared directories only when multiple problems use them.
 
 The repository includes an [Implement skill](skills/implement/SKILL.md) for adding future problem pages with the same structure and playback behavior. `AGENTS.md` points agents to it.
 
