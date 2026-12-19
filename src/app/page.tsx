@@ -44,6 +44,13 @@ const problems = [
     pattern: "Matrix · Simulation",
     href: "/problems/game-of-life",
   },
+  {
+    number: 399,
+    name: "Evaluate Division",
+    difficulty: "Medium",
+    pattern: "Graph · BFS",
+    href: "/problems/evaluate-division",
+  },
 ] as const;
 
 export default function Home() {
@@ -54,7 +61,8 @@ export default function Home() {
           LEETCODE / VISUALIZER
         </p>
         <h1 className="text-5xl font-medium leading-tight tracking-tight sm:text-7xl">
-          Understand every<br />
+          Understand every
+          <br />
           <span className="bg-linear-to-b from-white to-neutral-500 bg-clip-text text-transparent">
             step.
           </span>
